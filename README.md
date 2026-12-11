@@ -21,6 +21,6 @@ A clock for Omarchy with alarms, timers, a stopwatch and world clocks. Timers ar
 
 ## Find me
 
-[X](https://x.com/CosmiCodeArcher) · [LinkedIn](https://www.linkedin.com/in/awodi-ochiponu-b10126204)
+[X](https://x.com/CosmiCodeArcher) · [LinkedIn](https://www.linkedin.com/in/hamzah-musa)
 
 Away from the keyboard: casual hooper 🏀, philosophy, and time outdoors.
